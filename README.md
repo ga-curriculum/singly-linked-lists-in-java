@@ -5,7 +5,6 @@
 In this lesson, we will explore the fundamental concepts of linked lists, a common data structure used in computer
 science. Unlike arrays, linked lists store elements in non-contiguous memory locations, linked by pointers. This
 structure allows for efficient insertion and removal of elements.
-Here's the learning objectives formatted in Markdown for your linked lists lesson:
 
 ## Learning Objectives
 
