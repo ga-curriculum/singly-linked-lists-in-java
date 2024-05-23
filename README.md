@@ -23,7 +23,7 @@ By the end of this lesson, you will be able to:
 1. [Concept and Structure of Linked Lists](#Concept-and-Structure-of-Linked-Lists)
 2. [Basic Operations](#Basic-Operations)
 3. [Comparative Analysis with Arrays](#Comparative-Analysis-with-Arrays)
-4. [Exercise](#Exercise)
+4. [Implementation in Java](#implementation-in-java)
 5. [Summary and Takeaways](#Summary-and-Takeaways)
 
 ## Concept and Structure of Linked Lists
