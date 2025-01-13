@@ -1,0 +1,31 @@
+import "https://pages.git.generalassemb.ly/modular-curriculum-all-courses/universal-resources-internal/static/v2/pkl/template.pkl" as Template
+
+// Add microlessons here, in the order they should be delivered
+
+setup = new Template.Microlesson {
+  friendlyName = "Setup"
+  dirName = "setup"
+  type = "Content"
+  videoUrl = ""
+}
+
+referencesAndNodes = new Template.Microlesson {
+  friendlyName = "References and Nodes"
+  dirName = "references-and-nodes"
+  type = "Content"
+  videoUrl = ""
+}
+
+singlyLinkedLists = new Template.Microlesson {
+  friendlyName = "Singly Linked Lists"
+  dirName = "singly-linked-lists"
+  type = "Content"
+  videoUrl = ""
+}
+
+singlyLinkedListImplementation = new Template.Microlesson {
+  friendlyName = "Singly Linked List Implementation"
+  dirName = "singly-linked-list-implementation"
+  type = "Content"
+  videoUrl = ""
+}
