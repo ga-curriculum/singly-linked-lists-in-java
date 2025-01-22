@@ -169,6 +169,8 @@ class SinglyLinkedList {
 ```
 
 ## Demo of a singly linked list
+Now, lets look at how we can with the newly created singly linked list class.
+
 ```java
 public class SinglyLinkedListDemo {
     public static void main(String[] args) {
@@ -198,3 +200,8 @@ public class SinglyLinkedListDemo {
     }
 }
 ```
+
+## Independent practice
+(15 min)
+
+Implement a java function to reverse a singly linked list using an array to temporarily hold data.
