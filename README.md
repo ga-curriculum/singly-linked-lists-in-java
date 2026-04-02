@@ -30,9 +30,9 @@ Singly linked lists are one of the most powerful data structures that help mater
 
 ### Course landing pages
 
-- [JCD - Java Career Development Program](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/singly-linked-lists-in-java/canvas-landing-pages/jcd.html)
-- [JSC - Java Short Course](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/singly-linked-lists-in-java/canvas-landing-pages/jsc.html)
-- [Fallback](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/singly-linked-lists-in-java/canvas-landing-pages/fallback.html)
+- [JCD - Java Career Development Program](https://ga-curriculum.github.io/singly-linked-lists-in-java/canvas-landing-pages/jcd.html)
+- [JSC - Java Short Course](https://ga-curriculum.github.io/singly-linked-lists-in-java/canvas-landing-pages/jsc.html)
+- [Fallback](https://ga-curriculum.github.io/singly-linked-lists-in-java/canvas-landing-pages/fallback.html)
 
 ### Resources
 
@@ -44,4 +44,4 @@ Singly linked lists are one of the most powerful data structures that help mater
 
 ---
 
-**Find a 👾 bug 👾 or have suggestions? [Let us know](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/universal-resources-internal/module-feedback.html)!**
+**Find a 👾 bug 👾 or have suggestions? [Let us know](https://ga-curriculum.github.io/universal-resources-internal/module-feedback.html)!**
